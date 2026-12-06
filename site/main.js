@@ -22,3 +22,14 @@
   var year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
 })();
+
+// Slide the deli menu items in when the board scrolls into view.
+(function () {
+  var board = document.querySelector(".board");
+  if (!board || !("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("js");
+  var io = new IntersectionObserver(function (entries) {
+    if (entries[0].isIntersecting) { board.classList.add("in"); io.disconnect(); }
+  }, { threshold: 0.25 });
+  io.observe(board);
+})();

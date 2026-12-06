@@ -98,6 +98,55 @@ nav .btn{color:#fff}
 @media (max-width:860px){.deli-row{grid-template-columns:1fr;gap:32px}}
 @media (max-width:420px){.board{padding:22px 18px 18px}.board-list{columns:1}}
 
+/* animated sandwich */
+.sandwich{max-width:360px;margin:0 0 22px}
+.sandwich svg{width:100%;height:auto;overflow:visible}
+.sandwich .plate{fill:#d9e1f1}
+.sandwich .bun{fill:#e0a458;stroke:#b5762d;stroke-width:3;stroke-linejoin:round}
+.sandwich .bun-edge{stroke:#b5762d;stroke-width:3;stroke-linecap:round}
+.sandwich .seeds{fill:#fbefd5}
+.sandwich .lettuce{fill:#5fae45;stroke:#3f8a2c;stroke-width:2.5;stroke-linejoin:round}
+.sandwich .tomato{fill:#e0473c;stroke:#b42f26;stroke-width:2.5}
+.sandwich .cheese{fill:#f6c343;stroke:#d79e18;stroke-width:2.5;stroke-linejoin:round}
+.sandwich .meat{fill:#e88a8a;stroke:#c0605f;stroke-width:2.5;stroke-linejoin:round}
+.sandwich .meat-2{fill:#f0a3a0}
+.sandwich .pick{stroke:#b5762d;stroke-width:3;stroke-linecap:round}
+.sandwich .flag{fill:var(--red)}
+.sandwich .layer{transform-box:view-box;animation-duration:7s;animation-timing-function:cubic-bezier(.2,.8,.3,1);animation-iteration-count:infinite;animation-fill-mode:both}
+@keyframes drop1{0%,0%{transform:translateY(-150px);opacity:0}6%{transform:translateY(0);opacity:1}8%{transform:translateY(-6px)}10%,86%{transform:translateY(0);opacity:1}94%,100%{transform:translateY(-24px);opacity:0}}
+.sandwich .l1{animation-name:drop1}
+@keyframes drop2{0%,7%{transform:translateY(-150px);opacity:0}13%{transform:translateY(0);opacity:1}15%{transform:translateY(-6px)}17%,86%{transform:translateY(0);opacity:1}94%,100%{transform:translateY(-24px);opacity:0}}
+.sandwich .l2{animation-name:drop2}
+@keyframes drop3{0%,14%{transform:translateY(-150px);opacity:0}20%{transform:translateY(0);opacity:1}22%{transform:translateY(-6px)}24%,86%{transform:translateY(0);opacity:1}94%,100%{transform:translateY(-24px);opacity:0}}
+.sandwich .l3{animation-name:drop3}
+@keyframes drop4{0%,21%{transform:translateY(-150px);opacity:0}27%{transform:translateY(0);opacity:1}29%{transform:translateY(-6px)}31%,86%{transform:translateY(0);opacity:1}94%,100%{transform:translateY(-24px);opacity:0}}
+.sandwich .l4{animation-name:drop4}
+@keyframes drop5{0%,28%{transform:translateY(-150px);opacity:0}34%{transform:translateY(0);opacity:1}36%{transform:translateY(-6px)}38%,86%{transform:translateY(0);opacity:1}94%,100%{transform:translateY(-24px);opacity:0}}
+.sandwich .l5{animation-name:drop5}
+@keyframes drop6{0%,35%{transform:translateY(-150px);opacity:0}41%{transform:translateY(0);opacity:1}43%{transform:translateY(-6px)}45%,86%{transform:translateY(0);opacity:1}94%,100%{transform:translateY(-24px);opacity:0}}
+.sandwich .l6{animation-name:drop6}
+@keyframes drop7{0%,42%{transform:translateY(-150px);opacity:0}48%{transform:translateY(0);opacity:1}50%{transform:translateY(-6px)}52%,86%{transform:translateY(0);opacity:1}94%,100%{transform:translateY(-24px);opacity:0}}
+.sandwich .l7{animation-name:drop7}
+@media (prefers-reduced-motion:reduce){.sandwich .layer{animation:none}}
+
+/* menu items slide in when the board scrolls into view */
+.js .board-list li{opacity:0;transform:translateY(10px)}
+.js .board.in .board-list li{animation:rise .45s ease-out forwards}
+.js .board.in .board-list li:nth-child(1){animation-delay:0ms}
+.js .board.in .board-list li:nth-child(2){animation-delay:70ms}
+.js .board.in .board-list li:nth-child(3){animation-delay:140ms}
+.js .board.in .board-list li:nth-child(4){animation-delay:210ms}
+.js .board.in .board-list li:nth-child(5){animation-delay:280ms}
+.js .board.in .board-list li:nth-child(6){animation-delay:350ms}
+.js .board.in .board-list li:nth-child(7){animation-delay:420ms}
+.js .board.in .board-list li:nth-child(8){animation-delay:490ms}
+.js .board.in .board-list li:nth-child(9){animation-delay:560ms}
+.js .board.in .board-list li:nth-child(10){animation-delay:630ms}
+.js .board.in .board-list li:nth-child(11){animation-delay:700ms}
+.js .board.in .board-list li:nth-child(12){animation-delay:770ms}
+@keyframes rise{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.js .board-list li{opacity:1;transform:none}.js .board.in .board-list li{animation:none}}
+
 /* visit */
 .visit{display:grid;grid-template-columns:1fr 1.15fr;gap:48px;align-items:start}
 address{font-style:normal;font-size:1.1rem;margin:20px 0 24px;font-weight:500}
