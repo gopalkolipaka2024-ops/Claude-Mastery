@@ -85,6 +85,19 @@ nav .btn{color:#fff}
 .dept .count{margin:0 0 10px;color:var(--red);font-weight:700;font-size:.9rem;letter-spacing:.02em}
 .dept p{margin:0;color:var(--muted);font-size:.98rem}
 
+/* deli */
+.deli{background:var(--card);border-top:1px solid var(--line)}
+.deli-row{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center}
+.board{background:var(--navy-deep);color:#fff;border-radius:14px;padding:28px 28px 22px;box-shadow:0 18px 40px -24px rgba(11,23,52,.6);border-top:6px solid var(--red)}
+.board-title{margin:0 0 14px;font:800 1rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:#b3c3e2}
+.board-list{list-style:none;margin:0;padding:0;columns:2;column-gap:28px}
+.board-list li{break-inside:avoid;display:flex;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px dashed rgba(255,255,255,.18)}
+.dish{font:800 1.45rem/1.05 var(--display);text-transform:uppercase;letter-spacing:.01em}
+.tag{font-size:.78rem;font-weight:600;color:var(--navy-deep);background:#fdecef;border-radius:999px;padding:2px 9px;white-space:nowrap}
+.board-foot{margin:14px 0 0;font-size:.85rem;color:#8c98ad}
+@media (max-width:860px){.deli-row{grid-template-columns:1fr;gap:32px}}
+@media (max-width:420px){.board{padding:22px 18px 18px}.board-list{columns:1}}
+
 /* visit */
 .visit{display:grid;grid-template-columns:1fr 1.15fr;gap:48px;align-items:start}
 address{font-style:normal;font-size:1.1rem;margin:20px 0 24px;font-weight:500}
